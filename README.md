@@ -1,19 +1,21 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:8B5CF6&height=220&section=header&text=Shyam%20S&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Aspiring%20Software%20Developer%20%7C%20AI%20Enthusiast&descAlignY=56&descSize=16&descColor=E6EDF3" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:8B5CF6&height=200&section=header&text=Shyam%20S&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Aspiring%20Software%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=13&descColor=E6EDF3" alt="header"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=650&height=60&lines=Welcome+to+my+GitHub+profile!+%F0%9F%91%8B;Computer+Science+Student+@+SRM+IST+KTR;I+build+AI-powered+applications+%F0%9F%A4%96;Java+%7C+Python+%7C+SQL+%7C+AI%2FML;Turning+ideas+into+code+%E2%9C%A8)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&height=50&lines=Welcome+to+my+GitHub+profile!+%F0%9F%91%8B;Computer+Science+Student+@+SRM+IST+KTR;I+build+AI-powered+applications+%F0%9F%A4%96;Java+%7C+Python+%7C+SQL+%7C+AI%2FML;Turning+ideas+into+code+%E2%9C%A8)](https://git.io/typing-svg)
 
 ![Open to Internships](https://img.shields.io/badge/Open_to-Internships_%26_Collaboration-16a34a?style=for-the-badge&logo=handshake&logoColor=white)
 ![Followers](https://img.shields.io/github/followers/shyam-528?style=for-the-badge&logo=github&label=Followers&color=58A6FF)
 ![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fshyam-528&query=%24.public_repos&style=for-the-badge&logo=github&label=Repos&color=8B5CF6)
 ![Profile Views](https://komarev.com/ghpvc/?username=shyam-528&style=for-the-badge&color=1F6FEB&abbreviated=true)
 
+<sub>[About](#-about-me) · [Stack](#-tech-stack) · [Stats](#-github-stats) · [Activity](#-activity) · [Projects](#-featured-projects) · [Connect](#-lets-connect)</sub>
+
 </div>
 
 ---
 
-## 🙋‍♂️ About Me
+### 🙋 About Me
 
 ```yaml
 name: Shyam S
@@ -28,7 +30,7 @@ fun_fact: "I talk to chatbots more than humans 🤖"
 
 ---
 
-## 🛠️ Tech Stack
+### 🧰 Tech Stack
 
 <div align="center">
 
@@ -44,7 +46,7 @@ fun_fact: "I talk to chatbots more than humans 🤖"
 
 ---
 
-## 📊 GitHub Stats
+### 📊 GitHub Stats
 
 <div align="center">
 
@@ -68,9 +70,14 @@ fun_fact: "I talk to chatbots more than humans 🤖"
 
 ---
 
-## 📈 Activity
+### 📈 Activity
 
 <div align="center">
+
+[![Snake Workflow](https://github.com/shyam-528/shyam-528/actions/workflows/snake.yml/badge.svg)](https://github.com/shyam-528/shyam-528/actions/workflows/snake.yml)
+[![3D Contribution](https://github.com/shyam-528/shyam-528/actions/workflows/3d-contrib.yml/badge.svg)](https://github.com/shyam-528/shyam-528/actions/workflows/3d-contrib.yml)
+
+<br/>
 
 <img width="100%" src="https://ghchart.rshah.org/58A6FF/shyam-528" alt="Contribution Chart"/>
 
@@ -87,7 +94,7 @@ fun_fact: "I talk to chatbots more than humans 🤖"
 
 ---
 
-## 🚀 Featured Projects
+### 🚀 Featured Projects
 
 | Project | What it does | Stack |
 |:--|:--|:--|
@@ -98,7 +105,7 @@ fun_fact: "I talk to chatbots more than humans 🤖"
 
 ---
 
-## 🐍 Contribution Snake
+### 🐍 Contribution Snake
 
 <div align="center">
   <picture>
@@ -110,7 +117,7 @@ fun_fact: "I talk to chatbots more than humans 🤖"
 
 ---
 
-## 📫 Let's Connect
+### 📫 Let's Connect
 
 <div align="center">
 
@@ -125,7 +132,9 @@ open to internships & collaboration
 
 💡 *Feel free to reach out - I'd love to build something together!*
 
-⭐ *If you like my work, consider starring a repository.*
+<sub>⭐ If you like my work, consider starring a repository.</sub>
+
+<img src="https://img.shields.io/github/last-commit/shyam-528/shyam-528?label=Last%20updated&color=58A6FF&style=flat-square" alt="Last updated"/>
 
 </div>
 
