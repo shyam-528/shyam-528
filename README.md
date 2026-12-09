@@ -48,17 +48,21 @@ fun_fact: "I talk to chatbots more than humans 🤖"
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=shyam-528&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub Stats"/>
+<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shyam-528&theme=github_dark" alt="GitHub Stats"/>
+<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shyam-528&theme=github_dark&utcOffset=5.5" alt="Productive Time"/>
+
+<br/>
+
+<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shyam-528&theme=github_dark" alt="Top Languages"/>
+<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shyam-528&theme=github_dark" alt="Most Committed Language"/>
+
+<br/>
+
 <img height="165em" src="https://streak-stats.demolab.com?user=shyam-528&theme=github-dark&hide_border=true&background=0D1117&ring=58A6FF&fire=8B5CF6&currStreakNum=C9D1D9" alt="GitHub Streak"/>
 
 <br/>
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shyam-528&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="Top Languages"/>
-<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shyam-528&theme=github_dark" alt="Profile Summary"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=shyam-528&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shyam-528&theme=github_dark" alt="Profile Summary"/>
 
 </div>
 
@@ -68,15 +72,16 @@ fun_fact: "I talk to chatbots more than humans 🤖"
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shyam-528&theme=github-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=8B5CF6&point=ffffff&area=true&area_color=161B22" alt="Contribution Graph"/>
+<img width="100%" src="https://ghchart.rshah.org/58A6FF/shyam-528" alt="Contribution Chart"/>
 
-<br/><br/>
-
+<!-- 3D contribution graph - enable after running the workflow once:
+     Actions -> Generate 3D Contribution Graph -> Run workflow
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shyam-528/shyam-528/main/profile-3d-contrib/profile-night-rainbow.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shyam-528/shyam-528/main/profile-3d-contrib/profile-gitblock.svg">
   <img width="100%" alt="3D Contribution Graph" src="https://raw.githubusercontent.com/shyam-528/shyam-528/main/profile-3d-contrib/profile-night-rainbow.svg"/>
 </picture>
+-->
 
 </div>
 
@@ -84,22 +89,12 @@ fun_fact: "I talk to chatbots more than humans 🤖"
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/shyam-528/AI-Powered-Chatbot">
-  <img width="46%" src="https://github-readme-stats.vercel.app/api/pin/?username=shyam-528&repo=AI-Powered-Chatbot&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8B5CF6&text_color=C9D1D9" alt="AI-Powered Chatbot"/>
-</a>
-<a href="https://github.com/shyam-528/learnings">
-  <img width="46%" src="https://github-readme-stats.vercel.app/api/pin/?username=shyam-528&repo=learnings&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8B5CF6&text_color=C9D1D9" alt="learnings"/>
-</a>
-<a href="https://github.com/shyam-528/to-do-list-app">
-  <img width="46%" src="https://github-readme-stats.vercel.app/api/pin/?username=shyam-528&repo=to-do-list-app&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8B5CF6&text_color=C9D1D9" alt="To-Do List App"/>
-</a>
-<a href="https://github.com/shyam-528/weather-dashboard-">
-  <img width="46%" src="https://github-readme-stats.vercel.app/api/pin/?username=shyam-528&repo=weather-dashboard-&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8B5CF6&text_color=C9D1D9" alt="Weather Dashboard"/>
-</a>
-
-</div>
+| Project | What it does | Stack |
+|:--|:--|:--|
+| 🤖 **[AI-Powered Chatbot](https://github.com/shyam-528/AI-Powered-Chatbot)** | End-to-end AI chatbot with session memory, responsive chat UI, REST API & Docker deployment | `Python` `Flask` `Gemini API` `Docker` |
+| 📚 **[learnings](https://github.com/shyam-528/learnings)** | 45 Java programs across basic / intermediate / advanced branches - my college coding journey | `Java` `DSA` `OOP` |
+| ✅ **[to-do-list-app](https://github.com/shyam-528/to-do-list-app)** | Responsive task manager: filters, priorities, due dates, dark mode, drag-and-drop, localStorage | `HTML` `CSS` `JavaScript` |
+| 🌦️ **[weather-dashboard](https://github.com/shyam-528/weather-dashboard-)** | Live weather data & multi-day forecasts with search, geolocation and dynamic icons | `TypeScript` `REST API` |
 
 ---
 
