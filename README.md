@@ -21,6 +21,7 @@
 name: Shyam S
 located_in: India
 education: "B.Tech Computer Science @ SRM IST KTR"
+portfolio: "https://portfolio-theta-orpin-et029tsmsq.vercel.app/"
 current_focus: [AI / ML, Full-Stack Development, Automation]
 currently_learning: [DSA in Java, REST APIs, Docker]
 collaborating_on: "AI-Powered Chatbot & automation frameworks"
