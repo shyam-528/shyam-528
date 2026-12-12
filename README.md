@@ -15,7 +15,7 @@ I am a Computer Science student focused on AI/ML and full-stack development. Cur
 | Project | What it does | Stack |
 |---------|--------------|-------|
 | [AI-Powered-Chatbot](https://github.com/shyam-528/AI-Powered-Chatbot) | Chatbot with session memory, web UI, REST API, Docker | Flask, Gemini API, Python, HTML/CSS/JS |
-| [JARVIS](https://github.com/shyam-528/old-jarvis) | Personal AI assistant with multi-provider LLM failover, voice, Telegram | Python, FastAPI, Groq/Gemini/Zen, Kokoro TTS |
+| [JARVIS](https://github.com/shyam-528/old-jarvis) ([live](https://jarvis-beta-woad.vercel.app/)) | Personal AI assistant with multi-provider LLM failover, voice, Telegram | Python, FastAPI, Groq/Gemini/Zen, Kokoro TTS |
 | [Daily-Expense-Tracker](https://github.com/shyam-528/Daily-Expense-Tracker) | Income, expense, and category budget tracking with charts | React, Vite, Tailwind, Express, Node.js, Recharts |
 | [weather-dashboard-](https://github.com/shyam-528/weather-dashboard-) | Live weather and multi-day forecasts with city search and geolocation | React, TypeScript, Vite, Tailwind, Express, OpenWeatherMap |
 
