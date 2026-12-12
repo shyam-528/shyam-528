@@ -1,19 +1,32 @@
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg">
-  <img alt="" width="100%" src="./assets/profile-banner-light.svg">
+  <img alt="Shyam S. APIs, AI assistants, and automation." width="100%" src="./assets/profile-banner-light.svg">
 </picture>
 
-# Shyam S
+<strong>Computer Science &amp; Engineering undergraduate · Backend &amp; AI development</strong>
 
-**Computer Science & Engineering undergraduate · Backend & AI development**
+I build APIs, data-backed apps, and AI assistants for everyday work.
 
-I build APIs, data-backed web apps, and AI assistants that automate everyday tasks.
+[<kbd>Portfolio</kbd>](https://shyam-528.github.io/Portfoilo/) &nbsp; [<kbd>LinkedIn</kbd>](https://www.linkedin.com/in/shyam4) &nbsp; [<kbd>Email</kbd>](mailto:shyam05028@gmail.com)
 
-[Portfolio](https://shyam-528.github.io/Portfoilo/) · [LinkedIn](https://www.linkedin.com/in/shyam4) · [Email](mailto:shyam05028@gmail.com)
+Open to software engineering internships and open-source collaboration.
+
+</div>
 
 ## About
 
-I study Computer Science and Engineering at SRM IST KTR. I’m interested in how software behaves beyond the happy path, especially how a backend handles concurrent requests, validates imported data, and keeps background jobs reliable. I’m looking for software engineering internships and opportunities to contribute to open source, including Google Summer of Code.
+I study Computer Science and Engineering at **SRM IST KTR**. I’m interested in how software behaves beyond the happy path, particularly how a backend handles concurrent requests, validates imported data, and keeps background jobs reliable.
+
+## Toolkit
+
+| Area | What I build with |
+| :--- | :--- |
+| Languages | `Python` `Java` `TypeScript` `JavaScript` `SQL` |
+| Backend & data | `FastAPI` `Flask` `PostgreSQL` `SQLAlchemy` `Alembic` `SQLite` |
+| Web & delivery | `React` `Next.js` `Supabase` `Docker` `GitHub Actions` |
+| AI & vision | `Gemini API` `OpenCV` `NumPy` |
 
 ## Selected work
 
@@ -59,19 +72,20 @@ A responsive 3D site for exploring my work. It adapts a credited open-source tem
 **Stack** · React, TypeScript, Vite, Three.js, Framer Motion  
 **Status** · Deployed on [GitHub Pages](https://shyam-528.github.io/Portfoilo/).
 
-## Technical toolkit
-
-- **Languages** · Python, Java, TypeScript, JavaScript, SQL
-- **Backend** · FastAPI, Flask, REST APIs, SQLAlchemy, Alembic
-- **Frontend** · React, Next.js, HTML, CSS
-- **AI and computer vision** · Gemini API, OpenCV, NumPy
-- **Databases** · PostgreSQL, SQLite, Supabase
-- **Developer tools** · Docker, Git, GitHub Actions
-
 ## Current focus
 
-I’m developing AdmitIQ’s admissions backend and improving JARVIS’s automation workflows. I’m learning Django REST Framework, database design, and backend architecture while exploring how to contribute to existing open-source projects.
+I’m developing AdmitIQ’s admissions backend and improving JARVIS’s automation workflows. I’m learning Django REST Framework, database design, and backend architecture while exploring open-source contributions and Google Summer of Code.
 
-## Connect
+## GitHub activity
 
-For software engineering internships, technical collaboration, or open-source opportunities, reach out by [email](mailto:shyam05028@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/shyam4). Explore more of my work on [GitHub](https://github.com/shyam-528?tab=repositories) and in my [portfolio](https://shyam-528.github.io/Portfoilo/).
+[View my contribution history](https://github.com/shyam-528#contribution-activity) · [Browse all repositories](https://github.com/shyam-528?tab=repositories)
+
+<details>
+<summary>Play contribution snake</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shyam-528/shyam-528/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Animated visualization of my GitHub contributions" width="100%" src="https://raw.githubusercontent.com/shyam-528/shyam-528/output/github-contribution-grid-snake.svg">
+</picture>
+
+</details>
