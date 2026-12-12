@@ -15,18 +15,16 @@
 
 ---
 
-### 🙋 About Me
+### 👨‍💻 About Me
 
-```yaml
-name: Shyam S
-located_in: India
-education: "B.Tech Computer Science @ SRM IST KTR"
-current_focus: [AI / ML, Full-Stack Development, Automation]
-currently_learning: [DSA in Java, REST APIs, Docker]
-collaborating_on: "AI-Powered Chatbot & automation frameworks"
-ask_me_about: [Python, Java, Flask, chatbots, web apps]
-fun_fact: "I talk to chatbots more than humans 🤖"
-```
+Hi, I'm **Shyam S** 👋
+
+- 🎓 B.Tech Computer Science @ **SRM IST KTR**
+- 📍 India
+- 🤖 Building **AI-powered apps** with Python, Flask & Java
+- 🌱 Currently learning **DSA in Java, REST APIs & Docker**
+- 🎯 Focused on **AI/ML, full-stack development & automation**
+- 🤝 Open to **internships & collaboration**
 
 🌐 **Portfolio:** [portfolio-theta-orpin-et029tsmsq.vercel.app](https://portfolio-theta-orpin-et029tsmsq.vercel.app/)
 
