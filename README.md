@@ -26,7 +26,7 @@ Hi, I'm **Shyam S** 👋
 - 🎯 Focused on **AI/ML, full-stack development & automation**
 - 🤝 Open to **internships & collaboration**
 
-🌐 **Portfolio:** [portfolio-theta-orpin-et029tsmsq.vercel.app](https://portfolio-theta-orpin-et029tsmsq.vercel.app/)
+🌐 **Portfolio:** [Portfolio Website](https://portfolio-theta-orpin-et029tsmsq.vercel.app/)
 
 ---
 
