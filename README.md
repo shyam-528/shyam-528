@@ -2,6 +2,8 @@
 
 **B.Tech Computer Science student at SRM IST KTR — building AI/ML and full-stack applications.**
 
+[Portfolio website](https://portfolio-theta-orpin-et029tsmsq.vercel.app/)
+
 ## About
 
 I am a Computer Science student focused on AI/ML and full-stack development. Currently learning DSA in Java and REST API design. Open to internships and collaboration.
